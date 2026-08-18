@@ -1,6 +1,6 @@
 ---
 name: ontology
-description: Stanford's 7-step ontology methodology for TypeScript domain modeling — systematic process from competency questions to typed data architectures
+description: Stanford's 7-step ontology methodology for domain modeling — systematic process from competency questions to typed data architectures. TypeScript is the reference implementation; emit the project's target language.
 version: 1.0.0
 author: OpenClaw
 triggers:
@@ -16,7 +16,7 @@ triggers:
   - ontology
 ---
 
-# Ontology Engineering for TypeScript
+# Ontology Engineering (TypeScript reference implementation)
 
 > "An ontology is an explicit specification of a conceptualization."
 > — Thomas R. Gruber, Stanford KSL, 1993
@@ -24,6 +24,8 @@ triggers:
 ## Overview
 
 This skill teaches Stanford's 7-step ontology development methodology adapted for TypeScript + SQL domain modeling. It transforms unstructured domain knowledge into rigorous, typed data architectures.
+
+The methodology is **language-agnostic**; TypeScript + SQL is the *reference implementation* used in the examples. When the project targets another stack (C#, GDScript, Rust, Lua, …), keep the 7 steps and emit the equivalent artifacts in that stack: a typed model, validation of the constraints, and persisted instances.
 
 **Three theoretical pillars:**
 1. **Gruber 1993** — Defined ontology, Ontolingua translation architecture, 5 design criteria
